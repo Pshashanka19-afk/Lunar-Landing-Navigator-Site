@@ -3,7 +3,7 @@
 >  **Live Deployment**: [https://lunar-missionbrowser-1.onrender.com](https://lunar-missionbrowser-1.onrender.com)  
 >  **NASA Space Apps Challenge 2026**: Built for our **2nd NASA Space Apps Challenge in 2026** — proudly our **best hackathon experience and project to date**!
 
-**LUNARIS** is an aerospace-grade planetary visualization and mission analysis platform designed for evaluating lunar landing sites, solar illumination regimes, and Direct-to-Earth (DTE) communication windows for NASA's Commercial Lunar Payload Services (CLPS) and Artemis expeditions.
+**LUNARIS** is an aerospace-grade planetary visualization and mission analysis platform designed for evaluating lunar landing sites, solar illumination regimes  and Direct-to-Earth (DTE) communication windows for NASA's Commercial Lunar Payload Services (CLPS) and Artemis expeditions.
 
 ---
 
